@@ -1,0 +1,161 @@
+{
+  "intents": [
+    {
+      "tag": "salutation",
+      "patterns": [
+        "Bonjour",
+        "Salut",
+        "Bonsoir",
+        "Coucou",
+        "Hey",
+        "Salut, ça va ?",
+        "Yo",
+        "Bonne journée"
+      ],
+      "responses": [
+        "Bonjour !",
+        "Salut, comment puis-je vous aider ?",
+        "Hey, ravi de vous voir ici 👋"
+      ]
+    },
+    {
+      "tag": "au_revoir",
+      "patterns": [
+        "Au revoir",
+        "Bye",
+        "A bientôt",
+        "Bonne soirée",
+        "Merci, à plus tard",
+        "Ciao"
+      ],
+      "responses": [
+        "Au revoir, à bientôt 👋",
+        "Merci de votre visite, à la prochaine !"
+      ]
+    },
+    {
+      "tag": "merci",
+      "patterns": [
+        "Merci",
+        "Merci beaucoup",
+        "Je vous remercie",
+        "C'est gentil",
+        "Super merci"
+      ],
+      "responses": [
+        "Avec plaisir 😊",
+        "De rien, je suis là pour ça !",
+        "Toujours heureux d’aider."
+      ]
+    },
+    {
+      "tag": "horaires",
+      "patterns": [
+        "Quels sont vos horaires ?",
+        "Quand êtes-vous ouvert ?",
+        "Heures d'ouverture",
+        "Vos horaires de travail",
+        "À quelle heure commencez-vous ?",
+        "À quelle heure fermez-vous ?"
+      ],
+      "responses": [
+        "Nous sommes ouverts de 9h à 17h du dimanche au jeudi.",
+        "Nos horaires : 9h - 17h, du dimanche au jeudi."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "Comment vous contacter ?",
+        "Votre numéro ?",
+        "Adresse mail ?",
+        "Je peux avoir vos coordonnées ?",
+        "Moyen de vous joindre ?"
+      ],
+      "responses": [
+        "Vous pouvez nous appeler au +213 555 555 555 📞 ou par mail : contact@entreprise.dz",
+        "Notre téléphone : +213 555 555 555, Email : contact@entreprise.dz"
+      ]
+    },
+    {
+      "tag": "aide",
+      "patterns": [
+        "J'ai besoin d'aide",
+        "Pouvez-vous m'aider ?",
+        "Support",
+        "Assistance",
+        "J’ai une question"
+      ],
+      "responses": [
+        "Bien sûr ! Dites-moi votre question et je ferai de mon mieux.",
+        "Je suis là pour vous aider, posez votre question !"
+      ]
+    },
+    {
+      "tag": "produits",
+      "patterns": [
+        "Quels produits proposez-vous ?",
+        "Vos services ?",
+        "Qu'est-ce que vous vendez ?",
+        "Parlez-moi de vos offres"
+      ],
+      "responses": [
+        "Nous proposons une large gamme de services numériques et de solutions logicielles.",
+        "Nos produits incluent : développement web, IA, solutions cloud, et assistance technique."
+      ]
+    },
+    {
+      "tag": "prix",
+      "patterns": [
+        "Combien ça coûte ?",
+        "Vos tarifs ?",
+        "Prix des services",
+        "C’est cher ?",
+        "Donnez-moi une idée de prix"
+      ],
+      "responses": [
+        "Nos prix varient selon le service demandé. Contactez-nous pour un devis personnalisé.",
+        "Nous proposons des formules adaptées à tous les budgets."
+      ]
+    },
+    {
+      "tag": "lieu",
+      "patterns": [
+        "Où êtes-vous situé ?",
+        "Votre adresse ?",
+        "Emplacement de l’entreprise",
+        "Où vous trouver ?"
+      ],
+      "responses": [
+        "Notre siège est situé à Alger, Hydra.",
+        "Vous pouvez nous visiter à Alger, quartier Hydra."
+      ]
+    },
+    {
+      "tag": "paiement",
+      "patterns": [
+        "Quels moyens de paiement acceptez-vous ?",
+        "Puis-je payer par carte ?",
+        "Vous prenez les virements ?",
+        "Paiement possible en espèces ?"
+      ],
+      "responses": [
+        "Nous acceptons les paiements par carte bancaire, virement et espèces.",
+        "Vous pouvez régler via carte, virement ou espèces selon votre convenance."
+      ]
+    },
+    {
+      "tag": "delai",
+      "patterns": [
+        "Quel est le délai de livraison ?",
+        "Combien de temps pour recevoir ma commande ?",
+        "Temps d’attente",
+        "Délai moyen ?"
+      ],
+      "responses": [
+        "Nos délais de livraison varient entre 2 et 5 jours ouvrables.",
+        "En moyenne, vos services seront livrés sous 3 jours."
+      ]
+    }
+  ]
+}
